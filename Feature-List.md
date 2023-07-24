@@ -1,3 +1,8 @@
+1. Users
+    - Users can login, signup, logout, or login as demo.
+    - Logged in users directed login home.
+    - Logged out users directed logout home.
+
 1. Servers
     - Users should be able to view all publicly created servers.
     - Users should be able to create new servers.
