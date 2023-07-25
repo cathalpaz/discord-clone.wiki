@@ -74,3 +74,33 @@
   * When I click on the server dropdown menu:
     * I can click "Delete Server" to open a confirm delete modal, then permanently delete my server.
       * So that I can remove any unwanted servers.
+
+## Channels
+
+### Create Channels
+
+* As a logged in user and owner of the server, I want to be able to create channels within my server.
+  * When I click on the '+' button on channels section on my server:
+    * I can enter a channel name and type then create that channel.
+      * So that I can create new spaces within the server for different topics.
+
+### Viewing Channels
+
+* As a logged in user and member or owner of the server, I want to be able to view channels within the server.
+  * When I'm on the server's icon:
+    * I can view a channel section with all of the channels available.
+      * So that I can view and navigate to each channel.
+
+### Updating Channels
+
+* As a logged in user and an owner of the server, I want to be able to edit the channels within my server.
+  * When I click on the 'Edit' button next to the channel name:
+    * I can view a form and edit the channel name and/or type.
+      * So that I can fix any errors or update information for my channel.
+
+### Deleting Channels
+
+* As a logged in user and an owner of the server, I want to be able to delete any channels within my server.
+  * When I click on the 'Delete' button next to the channel name:
+    * I can confirm through a delete modal, then permanently delete that channel.
+      * So that I can remove any unwanted channels.
