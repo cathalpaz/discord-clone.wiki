@@ -1,22 +1,39 @@
+# User Stories
+
 ## Users
 
 ### Sign Up
-As an unauthorized and unregistered user, I want to be able to sign up when I navigate to `/register`.
-- I want to be able to enter my username, password, and email on a form.
-- If successful, I want to be logged in and navigated to `/channels/@me`.
-- If unsuccessful, I want to see my validation errors and my entered info already populated on the form.
 
-### Log In
-As an unauthorized and registered user, I want to be able to log in when I navigate to `/login`.
-- I want to be able to enter my username/email and password on a form.
-- If successful, I want to be logged in and navigated to `/channels/@me`.
-- If unsuccessful, I want to see my validation errors and my entered info already populated on the form.
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+  * When I'm on the `/register` page:
+    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+    * I would like the website to log me in upon successful completion of the sign-up form.
+      * So that I can seamlessly access the site's functionality
+  * When I enter invalid data on the sign-up form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * So that I can try again without needing to refill forms I entered valid data into.
+
+### Log in
+
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+  * When I'm on the `/login` page:
+    * I would like to be able to enter my email or username and password on a clearly laid out form.
+    * I would like the website to log me in upon successful completion of the lob-up form.
+      * So that I can seamlessly access the site's functionality
+  * When I enter invalid data on the log-up form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+      * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
-As an unauthorized user, I want to find a button to login as a Demo User when I navigate to `/login`.
-- I want to be able to click on a Demo User button and be logged in as a user from the database.
-- When logged in, I want to be given full access to navigate the site as a normal user.
+
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/register` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on the `/login` page:
+    * I can click on a Demo User button to log me in and allow me access as a normal user.
+      * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### Log Out
-As an authorized user, I want to be able to access a user menu and a log out button.
-- I want to be redirected to the landing page once I am logged out.
+
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+  * While on any page of the site:
+    * I can log out of my account and be redirected to the landing page.
+      * So that I can easily log out to keep my information secure.
