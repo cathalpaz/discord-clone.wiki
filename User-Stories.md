@@ -37,3 +37,40 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to the landing page.
       * So that I can easily log out to keep my information secure.
+
+## Servers
+
+### Create Servers
+
+* As a logged in user, I want to be able to create a new server.
+  * When I click on the 'Add a server' button on the left server panel:
+    * I can enter a server name and image and become the owner of the server.
+      * So that I can create a space of my interests with friends.
+
+### Join Servers
+
+* As a logged in user, I want to be able to join servers.
+  * When I click on the 'Explore' button on the left server panel:
+    * I am directed to a page of public joinable servers.
+      * So that I can join a space of my interests.
+
+### Viewing Servers
+
+* As a logged in user, I want to be able to view servers I'm apart of.
+  * When I'm on the `/channels/@me` page:
+    * I can view a sidebar with servers I am apart of.
+      * So that I can see all my joined/created servers and their icons.
+
+### Updating Servers
+
+* As a logged in user and an owner of the server, I want to be able to edit my server.
+  * When I click on the server dropdown menu:
+    * I can click "Server Settings" to open a form and make changes to the current server.
+      * So that I can fix any errors or update information for my server.
+
+### Deleting Servers
+
+* As a logged in user and an owner of the server, I want to be able to delete my server.
+  * When I click on the server dropdown menu:
+    * I can click "Delete Server" to open a confirm delete modal, then permanently delete my server.
+      * So that I can remove any unwanted servers.
