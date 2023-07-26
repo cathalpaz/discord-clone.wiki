@@ -104,3 +104,63 @@
   * When I click on the 'Delete' button next to the channel name:
     * I can confirm through a delete modal, then permanently delete that channel.
       * So that I can remove any unwanted channels.
+
+## Channel Messages
+
+### Sending Channel Messages
+
+* As a logged in user and member of the server, I want to be able to send messages in the server's channels.
+  * When I click on channel page:
+    * I can type text in the message input.
+      * So that I can communicate in the channel.
+
+### Viewing Channel Messages
+
+* As a logged in user and member of the server, I want to be able to view messages in the server's channels.
+  * When I click on channel page:
+    * I can view a list of messages, the user icon that sent the message, and the timestamps for each message.
+      * So that I can view communications in the channel.
+
+### Updating Channel Messages
+
+* As a logged in user and member of the server, I want to be able to edit the messages I have sent in the channel.
+  * When I click on my sent message:
+    * I can press an edit button to update the text in my message.
+      * So that I can fix any errors or update the information of my message.
+
+### Deleting Channel Messages
+
+* As a logged in user and member of the server, I want to be able to delete any message I have sent in the channel.
+  * When I click on my sent message:
+    * I can press a delete button to delete my message.
+      * So that I can remove any of my unwanted messages.
+
+## Direct Messages
+
+### Sending Direct Messages
+
+* As a logged in user, I want to be able to send messages to other users.
+  * When I click on another user's profile:
+    * I can hit a send message button and open a direct message chat to type in the message input.
+      * So that I can communicate with other users.
+
+### Viewing Direct Messages
+
+* As a logged in user, I want to be able to my view messages with other users.
+  * When I click on a direct message chat or open a new chat with another user:
+    * I can view a list of messages, the user icon that sent the message, and the timestamps for each message.
+      * So that I can view communications with other users.
+
+### Updating Direct Messages
+
+* As a logged in user, I want to be able to edit the messages I have sent to another user.
+  * When I click on my sent message:
+    * I can press an edit button to update the text in my message.
+      * So that I can fix any errors or update the information of my message.
+
+### Deleting Direct Messages
+
+* As a logged in user, I want to be able to delete any message I have sent to another user.
+  * When I click on my sent message:
+    * I can press a delete button to delete my message.
+      * So that I can remove any of my unwanted messages.
