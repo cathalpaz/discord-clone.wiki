@@ -1,6 +1,11 @@
+# MVP List
+
+[ourname], a Discord clone.
+
 ## 1. Users
 - Users can sign up, log in, and log out.
-- Users can log in as a demo user.
+- Users can log in as a demo user to try the site.
+- Users can't view features without logging in.
 - Logged in users are directed to the /channels/@me page.
 - Logged out users are directed to the landing page.
 
