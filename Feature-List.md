@@ -1,6 +1,6 @@
 # MVP List
 
-[ourname], a Discord clone.
+Slacord, a Discord clone.
 
 ## 1. Users
 - Users can sign up, log in, and log out.
@@ -30,5 +30,3 @@
 ## 5. Direct Messages
 - Users should be able to view all direct messages between them and another user.
 - Users should be able to create new direct messages.
-- Users should be able to update messages they sent.
-- Users should be able to delete messages they sent.# 
