@@ -14,6 +14,8 @@ Slacord, a Discord clone.
 - Users should be able to create new servers.
 - Users should be able to update servers they created.
 - Users should be able to delete servers they created.
+- Users should be able to join public servers.
+- Users should be able to leave servers.
 
 ## 3. Channels
 - Users should be able to view all public channels in a server.
@@ -30,3 +32,6 @@ Slacord, a Discord clone.
 ## 5. Direct Messages
 - Users should be able to view all direct messages between them and another user.
 - Users should be able to create new direct messages.
+
+## 6. Friends
+- Users should be able to send, accept, or decline friend requests.
